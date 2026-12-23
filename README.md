@@ -1,7 +1,7 @@
 # Jagrit Rai
-
+<!-- 
 **Seeking a Summer 2027 internship in computer vision, 3D perception or robotics**  
-Austin, TX or Toronto, ON · May–August, including 10–12 week terms · [LinkedIn](https://www.linkedin.com/in/jagrit-rai51/)
+Austin, TX or Toronto, ON · May–August, including 10–12 week terms · [LinkedIn](https://www.linkedin.com/in/jagrit-rai51/) -->
 
 I’m an MASc candidate in Electrical and Computer Engineering at the **University of Toronto**, where I study single-photon LiDAR and computational imaging in the Helmy Group. I expect to graduate in September 2027.
 
