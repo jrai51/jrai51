@@ -7,7 +7,7 @@ I’m an MASc candidate in Electrical and Computer Engineering at the **Universi
 
 My research focuses on developing transformer-based models to reconstruct dense depth maps from sparse single-photon LiDAR measurements. I generate training data through physics-based simulations of photon arrival times. For experimental measurements, I assembled and characterized a 1550 nm time-of-flight imaging system using picosecond laser pulses, a single-photon avalanche diode (SPAD), and time-correlated single-photon counting.
 
-I earned my Bachelor of Computing (Honours) with a specialization in artificial intelligence at Queen’s University. During 16 months as a Junior Defence Scientist at Defence Research and Development Canada, I developed radar algorithms for drone detection and multi-target tracking. This work led to [two first-author IEEE papers](#publications).
+I earned my Bachelor of Computing (Honours) with a specialization in artificial intelligence at Queen’s University. During 16 months as a Junior Defence Scientist at Defence Research and Development Canada, I developed algorithms for drone detection from radar data and multi-target tracking. This work led to [two first-author IEEE papers](#publications).
 
 ## Selected projects
 
