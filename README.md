@@ -26,6 +26,10 @@ I trained a two-branch U-Net to fuse sparse LiDAR measurements with monocular de
 
 I evaluated depth-only reconstruction of missing regions covering 5–20% of each KITTI depth map. Across 5,482 held-out maps, global RMSE was **2.88 m**, compared with **7.04 m** for the best classical baseline.
 
+![Withheld KITTI depth samples in pink above matching crops of ground truth and U-Net prediction](https://raw.githubusercontent.com/jrai51/depth-only-inpainting/main/figures/KITTI-inpainting.png)
+
+*Pink marks the depth samples withheld from the model. The lower panels compare the outlined region on the same depth scale.*
+
 ### [Multi-target tracking · Stone Soup tutorial](https://github.com/jrai51/SAS_StoneSoup_Tutorial_2023)
 
 I presented a tutorial on Joint Probabilistic Data Association (JPDA) for multi-target radar tracking at IEEE SAS 2023. The notebook demonstrates track estimation from simulated bearing and range measurements.
