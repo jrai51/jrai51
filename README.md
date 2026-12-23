@@ -10,6 +10,14 @@ I hold a Bachelor of Computing (Honours) with a specialization in artificial int
 
 ## Selected projects
 
+### [Depth inpainting · Recovering missing geometry](https://github.com/jrai51/depth-only-inpainting)
+
+I evaluated depth-only reconstruction of missing regions covering 5–20% of each KITTI depth map. Across 5,482 held-out maps, global RMSE was **2.88 m**, compared with **7.04 m** for the best classical baseline.
+
+![Withheld KITTI depth samples in pink above matching crops of ground truth and U-Net prediction](https://raw.githubusercontent.com/jrai51/depth-only-inpainting/main/figures/KITTI-inpainting.png)
+
+*Pink marks the depth samples withheld from the model. The lower panels compare the outlined region on the same depth scale.*
+
 ### [Night Fury · Landing pad perception](https://github.com/jrai51/QADT-ZedSDK-Container)
 
 For the Queen’s Aerospace Design Team, I trained a YOLOv5s helipad detector and integrated it with a ZED stereo camera to estimate the pad’s position in 3D. The detector reached **0.95 mAP@0.5** on 3,521 validation images. The repository documents my work on the Docker and TensorRT setup for NVIDIA Jetson.
@@ -21,14 +29,6 @@ For the Queen’s Aerospace Design Team, I trained a YOLOv5s helipad detector an
 I trained a two-branch U-Net to fuse sparse LiDAR measurements with monocular depth estimates from Depth Anything V2. On 200 held-out KITTI frames, the residual model reduced RMSE from **2.80 m to 2.40 m** compared with LiDAR alone.
 
 ![KITTI scene, monocular depth, sparse LiDAR and three depth predictions](https://raw.githubusercontent.com/jrai51/RGB-LiDAR-Fusion-Depth-Completion/main/figs/VISUALIZED_COMPARISON.png)
-
-### [Depth inpainting · Recovering missing geometry](https://github.com/jrai51/depth-only-inpainting)
-
-I evaluated depth-only reconstruction of missing regions covering 5–20% of each KITTI depth map. Across 5,482 held-out maps, global RMSE was **2.88 m**, compared with **7.04 m** for the best classical baseline.
-
-![Withheld KITTI depth samples in pink above matching crops of ground truth and U-Net prediction](https://raw.githubusercontent.com/jrai51/depth-only-inpainting/main/figures/KITTI-inpainting.png)
-
-*Pink marks the depth samples withheld from the model. The lower panels compare the outlined region on the same depth scale.*
 
 ### [Multi-target tracking · Stone Soup tutorial](https://github.com/jrai51/SAS_StoneSoup_Tutorial_2023)
 
